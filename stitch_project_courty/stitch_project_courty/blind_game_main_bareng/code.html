@@ -1,0 +1,350 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blind Game — Main Bareng | Project GOR</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#416900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACF847',
+        'light-on-secondary-container': '#2C4900',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#94DE2D',
+        'dark-on-secondary': '#1F3700',
+        'dark-secondary-container': '#7AC100',
+        'dark-on-secondary-container': '#102000',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"SF Compact"', '"SF Compact Display"', '"SF Pro Display"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div>
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Blind Game</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Temukan teman bermain di Surabaya</p>
+      </div>
+      <button id="open-create" type="button" class="inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+        <span>Buat Sesi</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Safety & Privacy Notice -->
+      <div role="note" class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" aria-hidden="true">shield</span>
+        <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Privasi terjaga: Nomor telepon &amp; lokasi pribadi tidak ditampilkan. Pertemuan selalu dilakukan di venue resmi.</p>
+      </div>
+
+      <!-- Filter Sport -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+        <button type="button" data-sport="Semua" class="sport-filter-chip shrink-0 min-h-[36px] px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Semua</button>
+        <button type="button" data-sport="Badminton" class="sport-filter-chip shrink-0 min-h-[36px] px-4 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">Badminton</button>
+        <button type="button" data-sport="Futsal" class="sport-filter-chip shrink-0 min-h-[36px] px-4 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">Futsal</button>
+        <button type="button" data-sport="Padel" class="sport-filter-chip shrink-0 min-h-[36px] px-4 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">Padel</button>
+      </div>
+
+      <!-- Open Sessions List -->
+      <section id="sessions-list" class="flex flex-col gap-gutter-md">
+        <!-- Rendered by JS -->
+      </section>
+
+    </main>
+
+    <!-- Edge-Darkening Gradient Backdrop + Floating Blur Bottom Navigation -->
+    <div aria-hidden="true" class="pointer-events-none fixed bottom-0 left-0 right-0 z-20 max-w-md mx-auto h-28 bg-gradient-to-t from-light-on-surface/55 via-light-on-surface/20 to-transparent"></div>
+    <nav aria-label="Navigasi utama" class="fixed bottom-4 left-4 right-4 z-30 max-w-[358px] mx-auto flex items-center justify-between gap-2">
+    <nav aria-label="Navigasi utama" class="fixed bottom-4 left-4 right-4 z-30 max-w-[358px] mx-auto rounded-full bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant shadow-lg px-2 py-1.5 grid grid-cols-5 items-center">
+      <a href="../customer-home/Beranda.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Beranda</span>
+      </a>
+      <a href="../customer-explore/CariLapangan.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Cari</span>
+      </a>
+      <a href="../customer-blind-game/BlindGame.html" aria-current="page" class="flex flex-col items-center justify-center min-h-[48px] text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">groups</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Blind Game</span>
+      </a>
+      <a href="../customer-bookings/BookingSaya.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">confirmation_number</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Booking</span>
+      </a>
+      <a href="../customer-profile/Profil.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Profil</span>
+      </a>
+    </nav>
+
+    <!-- Create Session Modal -->
+    <div id="create-modal" class="hidden fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center max-w-md mx-auto">
+      <form id="create-form" class="w-full bg-light-surface-container-lowest rounded-t-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Buat Sesi Blind Game</h2>
+          <button id="close-create" type="button" aria-label="Tutup" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface">Judul Sesi</span>
+          <input id="new-title" required type="text" placeholder="Contoh: Mabar Badminton Santai" class="min-h-[44px] px-4 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md">
+        </label>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface">Olahraga</span>
+            <select id="new-sport" class="min-h-[44px] px-3 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md">
+              <option value="Badminton">Badminton</option>
+              <option value="Futsal">Futsal</option>
+              <option value="Padel">Padel</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface">Patungan / Org</span>
+            <input id="new-price" required type="number" value="40000" class="min-h-[44px] px-4 rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md">
+          </label>
+        </div>
+
+        <button type="submit" class="w-full min-h-[48px] rounded-full bg-light-primary text-light-on-primary font-label text-label-lg mt-2">Publikasikan Sesi</button>
+      </form>
+    </div>
+
+  </nav></div>
+
+  <script>
+    (function () {
+      const sessions = [
+        { id: 1, title: 'Mabar Sabtu Malam Gubeng', sport: 'Badminton', level: 'Menengah', venue: 'GOR Kertajaya, Surabaya', time: 'Sab, 6 Des • 20:00 WIB', joined: 6, max: 8, price: 35000, status: 'Hampir Penuh', host: 'Dimas A.' },
+        { id: 2, title: 'Futsal Fun Match MERR', sport: 'Futsal', level: 'Semua Level', venue: 'MERR Arena Futsal', time: 'Min, 7 Des • 19:00 WIB', joined: 8, max: 12, price: 45000, status: 'Terbuka', host: 'Bagas P.' },
+        { id: 3, title: 'Padel Pagi Surabaya Barat', sport: 'Padel', level: 'Pemula - Menengah', venue: 'Pakuwon Padel Club', time: 'Min, 7 Des • 07:00 WIB', joined: 3, max: 4, price: 75000, status: 'Hampir Penuh', host: 'Nadia S.' }
+      ];
+      let activeSport = 'Semua';
+
+      function render() {
+        const list = document.getElementById('sessions-list');
+        list.innerHTML = '';
+        const filtered = sessions.filter(function (s) {
+          return activeSport === 'Semua' || s.sport === activeSport;
+        });
+
+        filtered.forEach(function (s) {
+          const left = s.max - s.joined;
+          const card = document.createElement('article');
+          card.className = 'bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md';
+          card.innerHTML =
+            '<div class="flex items-start justify-between gap-gutter-sm">' +
+              '<div>' +
+                '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm mb-1.5">' + s.sport + ' • ' + s.level + '</span>' +
+                '<h2 class="font-title text-title-lg text-light-on-surface">' + s.title + '</h2>' +
+                '<p class="font-body text-body-md text-light-on-surface-variant">' + s.venue + '</p>' +
+                '<p class="font-mono text-mono-sm text-light-on-surface mt-1">' + s.time + '</p>' +
+              '</div>' +
+              '<span class="shrink-0 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">' + (left > 0 ? left + ' Slot Sisa' : 'Penuh') + '</span>' +
+            '</div>' +
+            '<div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">' +
+              '<div>' +
+                '<span class="block font-label text-label-sm text-light-on-surface-variant">Host: ' + s.host + ' (' + s.joined + '/' + s.max + ')</span>' +
+                '<span class="font-mono text-mono-md tabular-nums text-light-primary">Rp ' + s.price.toLocaleString('id-ID') + '/org</span>' +
+              '</div>' +
+              '<button type="button" data-id="' + s.id + '" class="join-btn min-h-[40px] px-5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container"' + (left === 0 ? ' disabled' : '') + '>' + (left > 0 ? 'Gabung Sesi' : 'Penuh') + '</button>' +
+            '</div>';
+          list.appendChild(card);
+        });
+
+        document.querySelectorAll('.join-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = parseInt(btn.getAttribute('data-id'), 10);
+            const s = sessions.find(function (x) { return x.id === id; });
+            if (s && s.joined < s.max) {
+              s.joined += 1;
+              render();
+            }
+          });
+        });
+      }
+
+      document.querySelectorAll('.sport-filter-chip').forEach(function (c) {
+        c.addEventListener('click', function () {
+          activeSport = c.getAttribute('data-sport');
+          document.querySelectorAll('.sport-filter-chip').forEach(function (x) {
+            x.className = x.getAttribute('data-sport') === activeSport
+              ? 'sport-filter-chip shrink-0 min-h-[36px] px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+              : 'sport-filter-chip shrink-0 min-h-[36px] px-4 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md';
+          });
+          render();
+        });
+      });
+
+      const modal = document.getElementById('create-modal');
+      document.getElementById('open-create').addEventListener('click', function () { modal.classList.remove('hidden'); });
+      document.getElementById('close-create').addEventListener('click', function () { modal.classList.add('hidden'); });
+      document.getElementById('create-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        sessions.unshift({
+          id: Date.now(),
+          title: document.getElementById('new-title').value,
+          sport: document.getElementById('new-sport').value,
+          level: 'Semua Level',
+          venue: 'GOR Sudirman Badminton',
+          time: 'Sab, 6 Des • 21:00 WIB',
+          joined: 1,
+          max: 6,
+          price: parseInt(document.getElementById('new-price').value || '40000', 10),
+          status: 'Terbuka',
+          host: 'Rizky P. (Anda)'
+        });
+        modal.classList.add('hidden');
+        render();
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>
