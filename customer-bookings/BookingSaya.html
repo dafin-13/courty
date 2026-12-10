@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Saya &amp; Ulasan — Project GOR</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#416900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACF847',
+        'light-on-secondary-container': '#2C4900',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#94DE2D',
+        'dark-on-secondary': '#1F3700',
+        'dark-secondary-container': '#7AC100',
+        'dark-on-secondary-container': '#102000',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"SF Compact"', '"SF Compact Display"', '"SF Pro Display"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header & Tabs -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin pt-gutter-md pb-gutter-sm flex flex-col gap-gutter-md">
+      <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Booking Saya</h1>
+
+      <div role="tablist" aria-label="Status booking" class="grid grid-cols-3 p-1 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+        <button role="tab" data-tab="upcoming" aria-selected="true" class="booking-tab min-h-9 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Mendatang</button>
+        <button role="tab" data-tab="completed" aria-selected="false" class="booking-tab min-h-9 rounded-full text-light-on-surface-variant font-label text-label-md">Selesai</button>
+        <button role="tab" data-tab="cancelled" aria-selected="false" class="booking-tab min-h-9 rounded-full text-light-on-surface-variant font-label text-label-md">Dibatalkan</button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-md">
+
+      <!-- UPCOMING TAB -->
+      <section id="panel-upcoming" class="booking-panel flex flex-col gap-gutter-md">
+        <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm mb-1.5" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span> Terkonfirmasi
+              </span>
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">GOR Sudirman Badminton</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lapangan 2 (Karpet BWF) • Genteng</p>
+              <p class="font-mono text-mono-sm text-light-on-surface mt-1" data-design-text-token="mono-sm">Sab, 6 Des 2026 • 19:00–20:00 WIB</p>
+            </div>
+            <span class="font-mono text-mono-sm tabular-nums text-light-on-surface-variant">GOR-8492</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant">
+            <button id="open-cancel" type="button" class="min-h-[40px] px-4 rounded-full bg-light-surface-container-low text-light-error font-label text-label-md">Batalkan</button>
+            <a href="../customer-checkout/Pembayaran.html?mode=ticket" class="inline-flex items-center justify-center min-h-[40px] px-5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Tiket QR</a>
+          </div>
+        </article>
+      </section>
+
+      <!-- COMPLETED TAB (Eligible for Reviews!) -->
+      <section id="panel-completed" class="booking-panel hidden flex-col gap-gutter-md">
+        <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm mb-1.5" data-design-text-token="label-sm">Selesai</span>
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">MERR Arena Futsal</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lapangan Turf A • Mulyorejo</p>
+              <p class="font-mono text-mono-sm text-light-on-surface mt-1" data-design-text-token="mono-sm">Rab, 3 Des 2026 • 20:00–21:00 WIB</p>
+            </div>
+            <span class="font-mono text-mono-sm tabular-nums text-light-primary">Rp 150.000</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant">
+            <a href="../customer-venue/DetailVenue.html?venue=futsal-merr" class="min-h-[40px] px-4 rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-md inline-flex items-center">Pesan Lagi</a>
+            <button id="open-review" type="button" class="min-h-[40px] px-5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Beri Ulasan</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- CANCELLED & REFUND STATUS TAB -->
+      <section id="panel-cancelled" class="booking-panel hidden flex-col gap-gutter-md">
+        <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm mb-1.5" data-design-text-token="label-sm">Dibatalkan</span>
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pakuwon Padel Club</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Court 3 Outdoor • 1 Des 2026</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Refund Diproses</span>
+          </div>
+          <p class="font-body text-label-md text-light-on-surface-variant pt-2 border-t border-light-outline-variant">Pengembalian dana Rp 260.000 estimasi 1–3 hari kerja ke QRIS asal.</p>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Edge-Darkening Gradient Backdrop + Floating Blur Bottom Navigation -->
+    <div aria-hidden="true" class="pointer-events-none fixed bottom-0 left-0 right-0 z-20 max-w-md mx-auto h-28 bg-gradient-to-t from-light-on-surface/55 via-light-on-surface/20 to-transparent"></div>
+    <nav aria-label="Navigasi utama" class="fixed bottom-4 left-4 right-4 z-30 max-w-[358px] mx-auto rounded-full bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant shadow-lg px-2 py-1.5 grid grid-cols-5 items-center">
+      <a href="../customer-home/Beranda.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Beranda</span>
+      </a>
+      <a href="../customer-explore/CariLapangan.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Cari</span>
+      </a>
+      <a href="../customer-blind-game/BlindGame.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">groups</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Blind Game</span>
+      </a>
+      <a href="../customer-bookings/BookingSaya.html" aria-current="page" class="flex flex-col items-center justify-center min-h-[48px] text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">confirmation_number</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Booking</span>
+      </a>
+      <a href="../customer-profile/Profil.html" class="flex flex-col items-center justify-center min-h-[48px] text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm mt-0.5" data-design-text-token="label-sm">Profil</span>
+      </a>
+    </nav>
+
+    <!-- Review Modal -->
+    <div id="review-modal" class="hidden fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center max-w-md mx-auto">
+      <form id="review-form" class="w-full bg-light-surface-container-lowest rounded-t-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-title-lg text-light-on-surface">Ulasan MERR Arena Futsal</h3>
+          <button id="close-review" type="button" aria-label="Tutup" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" class="star-btn text-warning" data-star="1"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" class="star-btn text-warning" data-star="2"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" class="star-btn text-warning" data-star="3"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" class="star-btn text-warning" data-star="4"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          <button type="button" class="star-btn text-warning" data-star="5"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+        </div>
+        <textarea required rows="3" placeholder="Bagaimana kondisi lapangan dan fasilitasnya?" class="p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md"></textarea>
+        <button type="submit" class="w-full min-h-[48px] rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Kirim Ulasan</button>
+      </form>
+    </div>
+
+    <!-- Cancel Confirmation Modal -->
+    <div id="cancel-modal" class="hidden fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center max-w-md mx-auto">
+      <div class="w-full bg-light-surface-container-lowest rounded-t-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <h3 class="font-headline text-title-lg text-light-on-surface">Ajukan Pembatalan?</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant">Karena jadwal bermain kurang dari 24 jam, pengembalian dana mengikuti kebijakan venue (simulasi).</p>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button id="close-cancel" type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-md">Kembali</button>
+          <button id="confirm-cancel" type="button" class="min-h-[44px] rounded-full bg-light-error text-light-on-error font-label text-label-md">Ya, Batalkan</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.booking-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const target = tab.getAttribute('data-tab');
+          document.querySelectorAll('.booking-tab').forEach(function (t) {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'booking-tab min-h-9 rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+              : 'booking-tab min-h-9 rounded-full text-light-on-surface-variant font-label text-label-md';
+          });
+          document.querySelectorAll('.booking-panel').forEach(function (p) {
+            if (p.id === 'panel-' + target) {
+              p.classList.remove('hidden');
+              p.classList.add('flex');
+            } else {
+              p.classList.add('hidden');
+              p.classList.remove('flex');
+            }
+          });
+        });
+      });
+
+      const revModal = document.getElementById('review-modal');
+      document.getElementById('open-review').addEventListener('click', function () { revModal.classList.remove('hidden'); });
+      document.getElementById('close-review').addEventListener('click', function () { revModal.classList.add('hidden'); });
+      document.getElementById('review-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        revModal.classList.add('hidden');
+        document.getElementById('open-review').textContent = 'Ulasan Terkirim';
+        document.getElementById('open-review').disabled = true;
+      });
+
+      const canModal = document.getElementById('cancel-modal');
+      document.getElementById('open-cancel').addEventListener('click', function () { canModal.classList.remove('hidden'); });
+      document.getElementById('close-cancel').addEventListener('click', function () { canModal.classList.add('hidden'); });
+      document.getElementById('confirm-cancel').addEventListener('click', function () {
+        canModal.classList.add('hidden');
+        document.querySelector('[data-tab="cancelled"]').click();
+      });
+    })();
+  </script>
+
+
+</body></html>

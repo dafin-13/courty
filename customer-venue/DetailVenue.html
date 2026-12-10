@@ -1,0 +1,569 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Venue &amp; Jadwal — Courty</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#416900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACF847',
+        'light-on-secondary-container': '#2C4900',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#94DE2D',
+        'dark-on-secondary': '#1F3700',
+        'dark-secondary-container': '#7AC100',
+        'dark-on-secondary-container': '#102000',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"SF Compact"', '"SF Compact Display"', '"SF Pro Display"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes navFlipIn {
+      0% { transform: perspective(600px) rotateX(-75deg) scale(0.96); opacity: 0.5; }
+      100% { transform: perspective(600px) rotateX(0deg) scale(1); opacity: 1; }
+    }
+    @keyframes statusSlideOutLeft {
+      0% { transform: translateX(0); opacity: 1; }
+      100% { transform: translateX(-20px); opacity: 0; }
+    }
+    @keyframes statusSlideInRight {
+      0% { transform: translateX(20px); opacity: 0; }
+      100% { transform: translateX(0); opacity: 1; }
+    }
+    .animate-nav-flip { animation: navFlipIn 360ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .animate-status-out { animation: statusSlideOutLeft 150ms ease-in forwards; }
+    .animate-status-in { animation: statusSlideInRight 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col pb-28" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../customer-explore/CariLapangan.html" aria-label="Kembali ke pencarian" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Detail Venue &amp; Jadwal</h1>
+      <button id="fav-btn" type="button" aria-label="Simpan ke favorit" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+        <span id="fav-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+      </button>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl">
+
+      <!-- Galeri Venue -->
+      <section class="relative h-56 bg-light-surface-container-high">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-AXHbuzGtVRaOGalmkVWfZ-WE0QFmjOnNNiGMzctycWU4kUXU3ZEveWFkfQPR_q7UI8FZw5m7MDXU-A4DgXHAUM0IMWntJnzjZednXs_tvSyXRWWLMiADjK08dkBUkFpEMm4cqttUm66aAMfDn5oD9QzZ3GqlSMmkz_nlGY70_KdNmXsdbZ_mhuNNbs8u4H8t0pUurhpzwgDfeyerdWKlcKE03ZmC6TEddU7Sns52VkBB8zUYKoYNftNFPuivB04MsOE" alt="GOR Sudirman Badminton Surabaya" class="w-full h-full object-cover">
+        <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-sm" data-design-text-token="mono-sm">1 / 4 Foto</span>
+      </section>
+
+      <div class="px-page-margin flex flex-col gap-gutter-xl">
+
+        <!-- Info Utama Venue -->
+        <section class="flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm mb-1" data-design-text-token="label-sm">Badminton • Indoor</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">GOR Sudirman Badminton</h2>
+            </div>
+            <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              4.8 (124)
+            </span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Jl. Panglima Sudirman No. 48, Genteng, Surabaya • Buka 07:00 – 23:00 WIB</p>
+
+          <!-- Fasilitas -->
+          <div class="flex flex-wrap gap-gutter-sm pt-2">
+            <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_parking</span> Parkir Luas
+            </span>
+            <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shower</span> Ruang Bilas
+            </span>
+            <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">mosque</span> Mushola
+            </span>
+            <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">sports_bar</span> Kantin
+            </span>
+          </div>
+        </section>
+
+        <!-- 1. Pilih Lapangan (Ketuk Gambar Lapangan + Status Posisi di Kanan) -->
+        <section aria-labelledby="court-select-heading" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-2">
+            <h3 id="court-select-heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">1. Pilih Lapangan</h3>
+            <div class="overflow-hidden px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span id="court-layout-status" class="inline-block font-label text-label-sm font-semibold whitespace-nowrap">Posisi: Menyamping</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-md rounded-xl bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-3">
+            <div id="court-blueprint-interactive" class="flex flex-col gap-3">
+              <!-- Zona Menyamping -->
+              <div class="grid grid-cols-2 gap-2.5">
+                <button type="button" data-court="Lapangan 1 (Karpet BWF)" data-spec="Karpet Standar Turnamen • 1 Jam" data-price="85000" data-pos="Menyamping" class="blueprint-court p-2.5 rounded-lg bg-light-primary text-light-on-primary border-2 border-light-primary flex flex-col items-center gap-1.5 transition-colors">
+                  <svg viewBox="0 0 80 120" class="w-full h-24" fill="none" aria-hidden="true">
+                    <rect x="6" y="6" width="68" height="108" stroke="currentColor" stroke-width="1.8"></rect>
+                    <line x1="12" y1="6" x2="12" y2="114" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="68" y1="6" x2="68" y2="114" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="6" y1="15" x2="74" y2="15" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="6" y1="105" x2="74" y2="105" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="6" y1="45" x2="74" y2="45" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="6" y1="75" x2="74" y2="75" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="40" y1="6" x2="40" y2="45" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="40" y1="75" x2="40" y2="114" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="4" y1="60" x2="76" y2="60" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"></line>
+                  </svg>
+                  <span class="font-label text-label-sm font-semibold">Lapangan 1</span>
+                </button>
+                <button type="button" data-court="Lapangan 2 (VIP AC)" data-spec="Ber-AC Penuh • Durasi 1 Jam" data-price="115000" data-pos="Menyamping" class="blueprint-court p-2.5 rounded-lg bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-light-primary flex flex-col items-center gap-1.5 transition-colors">
+                  <svg viewBox="0 0 80 120" class="w-full h-24" fill="none" aria-hidden="true">
+                    <rect x="6" y="6" width="68" height="108" stroke="currentColor" stroke-width="1.8"></rect>
+                    <line x1="12" y1="6" x2="12" y2="114" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="68" y1="6" x2="68" y2="114" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="6" y1="15" x2="74" y2="15" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="6" y1="105" x2="74" y2="105" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="6" y1="45" x2="74" y2="45" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="6" y1="75" x2="74" y2="75" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="40" y1="6" x2="40" y2="45" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="40" y1="75" x2="40" y2="114" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="4" y1="60" x2="76" y2="60" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"></line>
+                  </svg>
+                  <span class="font-label text-label-sm font-semibold">Lapangan 2</span>
+                </button>
+              </div>
+
+              <!-- Zona Membelakangi -->
+              <div class="grid grid-cols-1">
+                <button type="button" data-court="Lapangan 3 (Standar)" data-spec="Area Selatan • Durasi 1 Jam" data-price="75000" data-pos="Membelakangi" class="blueprint-court p-2.5 rounded-lg bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-light-primary flex items-center justify-center gap-4 transition-colors">
+                  <svg viewBox="0 0 120 70" class="w-36 h-16" fill="none" aria-hidden="true">
+                    <rect x="6" y="6" width="108" height="58" stroke="currentColor" stroke-width="1.8"></rect>
+                    <line x1="6" y1="12" x2="114" y2="12" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="6" y1="58" x2="114" y2="58" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="15" y1="6" x2="15" y2="64" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="105" y1="6" x2="105" y2="64" stroke="currentColor" stroke-width="1.1"></line>
+                    <line x1="45" y1="6" x2="45" y2="64" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="75" y1="6" x2="75" y2="64" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="6" y1="35" x2="45" y2="35" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="75" y1="35" x2="114" y2="35" stroke="currentColor" stroke-width="1.2"></line>
+                    <line x1="60" y1="4" x2="60" y2="66" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"></line>
+                  </svg>
+                  <span class="font-label text-label-sm font-semibold">Lapangan 3</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Info Lapangan Terpilih -->
+            <div class="p-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <p id="selected-court-title" class="font-title text-title-md text-light-on-surface truncate">Lapangan 1 (Karpet BWF)</p>
+                <p id="selected-court-spec" class="font-body text-label-md text-light-on-surface-variant truncate">Karpet Standar Turnamen • 1 Jam</p>
+              </div>
+              <span id="selected-court-price" class="font-mono text-mono-md tabular-nums text-light-primary shrink-0">Rp 85.000</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kalender & Slot Waktu (Booking Calendar) -->
+        <section aria-labelledby="schedule-heading" class="flex flex-col gap-gutter-md">
+          <h3 id="schedule-heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">2. Pilih Tanggal &amp; Jam (WIB)</h3>
+
+          <!-- Date Selector -->
+          <div class="grid grid-cols-4 gap-gutter-sm">
+            <button type="button" data-date="Sab, 6 Des" class="date-btn p-2.5 rounded-md bg-light-primary text-light-on-primary text-center flex flex-col items-center">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Sab</span>
+              <span class="font-mono text-mono-md" data-design-text-token="mono-md">6 Des</span>
+            </button>
+            <button type="button" data-date="Min, 7 Des" class="date-btn p-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-center flex flex-col items-center">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Min</span>
+              <span class="font-mono text-mono-md" data-design-text-token="mono-md">7 Des</span>
+            </button>
+            <button type="button" data-date="Sen, 8 Des" class="date-btn p-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-center flex flex-col items-center">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Sen</span>
+              <span class="font-mono text-mono-md" data-design-text-token="mono-md">8 Des</span>
+            </button>
+            <button type="button" data-date="Sel, 9 Des" class="date-btn p-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-center flex flex-col items-center">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Sel</span>
+              <span class="font-mono text-mono-md" data-design-text-token="mono-md">9 Des</span>
+            </button>
+          </div>
+
+          <!-- Legend Status Slot (Color + Label, accessible) -->
+          <div class="flex flex-wrap items-center gap-gutter-md text-label-sm font-label">
+            <span class="inline-flex items-center gap-1.5 text-light-on-surface"><span class="w-3 h-3 rounded-sm bg-light-surface-container-lowest border border-light-primary"></span> Tersedia</span>
+            <span class="inline-flex items-center gap-1.5 text-light-primary"><span class="w-3 h-3 rounded-sm bg-light-primary"></span> Dipilih</span>
+            <span class="inline-flex items-center gap-1.5 text-on-warning-container"><span class="w-3 h-3 rounded-sm bg-warning-container"></span> Ditahan</span>
+            <span class="inline-flex items-center gap-1.5 text-light-on-surface-variant"><span class="w-3 h-3 rounded-sm bg-light-surface-container-high"></span> Terisi</span>
+          </div>
+
+          <!-- Time Slots Grid -->
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" disabled class="p-3 rounded bg-light-surface-container-high text-light-on-surface-variant cursor-not-allowed flex flex-col items-center">
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">16:00</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Terisi</span>
+            </button>
+            <button type="button" data-slot="17:00 - 18:00" class="slot-btn p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary flex flex-col items-center">
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">17:00</span>
+              <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">Tersedia</span>
+            </button>
+            <button type="button" data-slot="18:00 - 19:00" class="slot-btn p-3 rounded bg-light-primary text-light-on-primary border border-light-primary flex flex-col items-center">
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">18:00</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Dipilih</span>
+            </button>
+            <button type="button" disabled class="p-3 rounded bg-warning-container text-on-warning-container cursor-not-allowed flex flex-col items-center">
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">19:00</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Ditahan 8m</span>
+            </button>
+            <button type="button" data-slot="20:00 - 21:00" class="slot-btn p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary flex flex-col items-center">
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">20:00</span>
+              <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">Tersedia</span>
+            </button>
+            <button type="button" data-slot="21:00 - 22:00" class="slot-btn p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary flex flex-col items-center">
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">21:00</span>
+              <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">Tersedia</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Kebijakan Pembatalan & Aturan -->
+        <section class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Aturan &amp; Kebijakan Pembatalan</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Wajib memakai sepatu badminton non-marking. Pembatalan gratis hingga 24 jam sebelum jadwal bermain.</p>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Edge-Darkening Gradient Backdrop + Floating Blur Booking Bar with Flip -->
+    <div aria-hidden="true" class="pointer-events-none fixed bottom-0 left-0 right-0 z-20 max-w-md mx-auto h-28 bg-gradient-to-t from-light-on-surface/55 via-light-on-surface/20 to-transparent"></div>
+    <footer id="floating-booking-bar" class="fixed bottom-4 left-4 right-4 z-30 max-w-[358px] mx-auto rounded-full bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant shadow-lg px-4 py-2.5 flex items-center justify-between gap-3">
+      <div class="min-w-0">
+        <span id="summary-slot" class="block font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">Lapangan 1 • Sab, 6 Des • 18:00</span>
+        <span id="summary-price" class="font-mono text-mono-lg tabular-nums text-light-primary" data-design-text-token="mono-lg">Rp 85.000</span>
+      </div>
+      <a id="book-cta" href="../customer-checkout/Pembayaran.html" class="shrink-0 inline-flex items-center justify-center min-h-[44px] px-5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-transform duration-state-change" data-design-text-token="label-md">
+        Pesan Sekarang
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      let selectedCourt = 'Lapangan 1 (Karpet BWF)';
+      let selectedPrice = 85000;
+      let selectedDate = 'Sab, 6 Des';
+      let selectedSlot = '18:00 - 19:00';
+      let currentPos = 'Menyamping';
+      const floatingBar = document.getElementById('floating-booking-bar');
+      const statusEl = document.getElementById('court-layout-status');
+
+      function courtSvg(sport, heightCls) {
+        const h = heightCls || 'h-24';
+        if (sport === 'Padel') {
+          return '<svg viewBox="0 0 80 120" class="w-full ' + h + '" fill="none" aria-hidden="true">' +
+            '<rect x="6" y="6" width="68" height="108" rx="4" stroke="currentColor" stroke-width="2.2"/>' +
+            '<line x1="6" y1="30" x2="74" y2="30" stroke="currentColor" stroke-width="1.3"/>' +
+            '<line x1="6" y1="90" x2="74" y2="90" stroke="currentColor" stroke-width="1.3"/>' +
+            '<line x1="40" y1="30" x2="40" y2="90" stroke="currentColor" stroke-width="1.3"/>' +
+            '<line x1="4" y1="60" x2="76" y2="60" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"/>' +
+          '</svg>';
+        }
+        if (sport === 'Basket') {
+          return '<svg viewBox="0 0 80 120" class="w-full ' + h + '" fill="none" aria-hidden="true">' +
+            '<rect x="6" y="6" width="68" height="108" stroke="currentColor" stroke-width="2"/>' +
+            '<line x1="6" y1="60" x2="74" y2="60" stroke="currentColor" stroke-width="1.5"/>' +
+            '<circle cx="40" cy="60" r="12" stroke="currentColor" stroke-width="1.5"/>' +
+            '<rect x="28" y="6" width="24" height="24" stroke="currentColor" stroke-width="1.3"/>' +
+            '<rect x="28" y="90" width="24" height="24" stroke="currentColor" stroke-width="1.3"/>' +
+            '<path d="M14 6 L14 16 A26 26 0 0 0 66 16 L66 6" stroke="currentColor" stroke-width="1.3"/>' +
+            '<path d="M14 114 L14 104 A26 26 0 0 1 66 104 L66 114" stroke="currentColor" stroke-width="1.3"/>' +
+          '</svg>';
+        }
+        return '<svg viewBox="0 0 80 120" class="w-full ' + h + '" fill="none" aria-hidden="true">' +
+          '<rect x="6" y="6" width="68" height="108" stroke="currentColor" stroke-width="1.8"/>' +
+          '<line x1="12" y1="6" x2="12" y2="114" stroke="currentColor" stroke-width="1.1"/>' +
+          '<line x1="68" y1="6" x2="68" y2="114" stroke="currentColor" stroke-width="1.1"/>' +
+          '<line x1="6" y1="15" x2="74" y2="15" stroke="currentColor" stroke-width="1.1"/>' +
+          '<line x1="6" y1="105" x2="74" y2="105" stroke="currentColor" stroke-width="1.1"/>' +
+          '<line x1="6" y1="45" x2="74" y2="45" stroke="currentColor" stroke-width="1.2"/>' +
+          '<line x1="6" y1="75" x2="74" y2="75" stroke="currentColor" stroke-width="1.2"/>' +
+          '<line x1="40" y1="6" x2="40" y2="45" stroke="currentColor" stroke-width="1.2"/>' +
+          '<line x1="40" y1="75" x2="40" y2="114" stroke="currentColor" stroke-width="1.2"/>' +
+          '<line x1="4" y1="60" x2="76" y2="60" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"/>' +
+        '</svg>';
+      }
+
+      function loadExportedLayoutIfAny() {
+        try {
+          const raw = localStorage.getItem('courty_exported_layout');
+          if (!raw) return;
+          const items = JSON.parse(raw);
+          if (!Array.isArray(items) || !items.length) return;
+          const container = document.getElementById('court-blueprint-interactive');
+          container.innerHTML = '<div class="grid grid-cols-2 gap-2.5">' + items.map(function (item, idx) {
+            const price = idx === 1 ? 115000 : 85000;
+            const active = idx === 0;
+            const cls = active
+              ? 'bg-light-primary text-light-on-primary border-2 border-light-primary'
+              : 'bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-light-primary';
+            const rot = item.angle ? 'style="transform: rotate(' + item.angle + 'deg);"' : '';
+            return '<button type="button" data-court="' + item.label + ' (' + item.sport + ')" data-spec="Tata Letak GOR • ' + (item.angle || 0) + '°" data-price="' + price + '" data-pos="' + item.pos + '" class="blueprint-court p-2.5 rounded-lg ' + cls + ' flex flex-col items-center gap-1.5 transition-colors">' +
+              '<div class="w-16" ' + rot + '>' + courtSvg(item.sport, 'h-20') + '</div>' +
+              '<span class="font-label text-label-sm font-semibold">' + item.label + '</span>' +
+            '</button>';
+          }).join('') + '</div>';
+          selectedCourt = items[0].label + ' (' + items[0].sport + ')';
+          selectedPrice = 85000;
+          currentPos = items[0].pos;
+          statusEl.textContent = 'Posisi: ' + currentPos;
+        } catch (e) {}
+      }
+
+      function animateStatus(newPos) {
+        if (!newPos || newPos === currentPos) return;
+        currentPos = newPos;
+        statusEl.classList.remove('animate-status-in', 'animate-status-out');
+        void statusEl.offsetWidth;
+        statusEl.classList.add('animate-status-out');
+        setTimeout(function () {
+          statusEl.textContent = 'Posisi: ' + newPos;
+          statusEl.classList.remove('animate-status-out');
+          void statusEl.offsetWidth;
+          statusEl.classList.add('animate-status-in');
+        }, 150);
+      }
+
+      function triggerFlip() {
+        floatingBar.classList.remove('animate-nav-flip');
+        void floatingBar.offsetWidth;
+        floatingBar.classList.add('animate-nav-flip');
+      }
+
+      function updateSummary() {
+        const shortCourt = selectedCourt.split(' (')[0];
+        document.getElementById('summary-slot').textContent = shortCourt + ' • ' + selectedDate + ' • ' + selectedSlot.split(' - ')[0];
+        document.getElementById('summary-price').textContent = 'Rp ' + selectedPrice.toLocaleString('id-ID');
+        const q = new URLSearchParams({
+          court: selectedCourt,
+          price: selectedPrice,
+          date: selectedDate,
+          slot: selectedSlot
+        });
+        document.getElementById('book-cta').href = '../customer-checkout/Pembayaran.html?' + q.toString();
+        triggerFlip();
+      }
+
+      function bindBlueprintCourts() {
+        const btns = document.querySelectorAll('.blueprint-court');
+        btns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            selectedCourt = btn.getAttribute('data-court');
+            selectedPrice = parseInt(btn.getAttribute('data-price'), 10);
+            const spec = btn.getAttribute('data-spec') || 'Durasi 1 Jam';
+            const pos = btn.getAttribute('data-pos') || 'Menyamping';
+            const isRow = btn.classList.contains('flex-row') || pos === 'Membelakangi' && btn.querySelector('svg[viewBox="0 0 120 70"]');
+
+            btns.forEach(function (b) {
+              const bRow = b.querySelector('svg[viewBox="0 0 120 70"]');
+              const baseLayout = bRow
+                ? 'blueprint-court p-2.5 rounded-lg flex items-center justify-center gap-4 transition-colors '
+                : 'blueprint-court p-2.5 rounded-lg flex flex-col items-center gap-1.5 transition-colors ';
+              b.className = b === btn
+                ? baseLayout + 'bg-light-primary text-light-on-primary border-2 border-light-primary'
+                : baseLayout + 'bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-light-primary';
+            });
+
+            document.getElementById('selected-court-title').textContent = selectedCourt;
+            document.getElementById('selected-court-spec').textContent = spec;
+            document.getElementById('selected-court-price').textContent = 'Rp ' + selectedPrice.toLocaleString('id-ID');
+            animateStatus(pos);
+            updateSummary();
+          });
+        });
+      }
+
+      document.querySelectorAll('.date-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedDate = btn.getAttribute('data-date');
+          document.querySelectorAll('.date-btn').forEach(function (b) {
+            b.className = b === btn
+              ? 'date-btn p-2.5 rounded-md bg-light-primary text-light-on-primary text-center flex flex-col items-center'
+              : 'date-btn p-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-center flex flex-col items-center';
+          });
+          updateSummary();
+        });
+      });
+
+      document.querySelectorAll('.slot-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedSlot = btn.getAttribute('data-slot');
+          document.querySelectorAll('.slot-btn').forEach(function (b) {
+            if (b === btn) {
+              b.className = 'slot-btn p-3 rounded bg-light-primary text-light-on-primary border border-light-primary flex flex-col items-center';
+              b.children[1].className = 'font-label text-label-sm';
+              b.children[1].textContent = 'Dipilih';
+            } else {
+              b.className = 'slot-btn p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary flex flex-col items-center';
+              b.children[1].className = 'font-label text-label-sm text-success';
+              b.children[1].textContent = 'Tersedia';
+            }
+          });
+          updateSummary();
+        });
+      });
+
+      document.getElementById('fav-btn').addEventListener('click', function () {
+        const icon = document.getElementById('fav-icon');
+        const isFav = icon.textContent === 'favorite';
+        icon.textContent = isFav ? 'favorite_border' : 'favorite';
+        icon.style.fontVariationSettings = isFav ? "'FILL' 0" : "'FILL' 1";
+      });
+
+      loadExportedLayoutIfAny();
+      bindBlueprintCourts();
+    })();
+  </script>
+
+
+</body></html>

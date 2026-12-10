@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding — Project GOR</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#416900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACF847',
+        'light-on-secondary-container': '#2C4900',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#94DE2D',
+        'dark-on-secondary': '#1F3700',
+        'dark-secondary-container': '#7AC100',
+        'dark-on-secondary-container': '#102000',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"SF Compact"', '"SF Compact Display"', '"SF Pro Display"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between p-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M18 6.5C16.5 5 14.4 4 12 4C7.58 4 4 7.58 4 12C4 16.42 7.58 20 12 20C14.4 20 16.5 19 18 17.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            <path d="M9 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="18.5" cy="12" r="2.2" fill="#84CC16"></circle>
+          </svg>
+        </span>
+        <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Courty</span>
+      </div>
+      <a href="../customer-auth/Auth.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary px-3 py-2" data-design-text-token="label-md">Lewati</a>
+    </header>
+
+    <!-- STEP 1-3: VALUE PROPOSITION -->
+    <main id="onboarding-slides" class="flex-1 flex flex-col justify-center gap-gutter-xl py-8">
+      <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+        <img id="slide-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC-AXHbuzGtVRaOGalmkVWfZ-WE0QFmjOnNNiGMzctycWU4kUXU3ZEveWFkfQPR_q7UI8FZw5m7MDXU-A4DgXHAUM0IMWntJnzjZednXs_tvSyXRWWLMiADjK08dkBUkFpEMm4cqttUm66aAMfDn5oD9QzZ3GqlSMmkz_nlGY70_KdNmXsdbZ_mhuNNbs8u4H8t0pUurhpzwgDfeyerdWKlcKE03ZmC6TEddU7Sns52VkBB8zUYKoYNftNFPuivB04MsOE" alt="Lapangan olahraga modern di Surabaya" class="w-full h-52 object-cover">
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span id="slide-badge" class="inline-flex items-center w-fit px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Surabaya Launch</span>
+        <h1 id="slide-title" class="font-headline text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">Satu Platform. Semua Olahraga.</h1>
+        <p id="slide-desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">Temukan GOR badminton, futsal, basket, hingga padel di Surabaya dan cek jadwal kosong secara instan.</p>
+      </div>
+
+      <!-- Step Dots -->
+      <div class="flex items-center gap-2" role="tablist" aria-label="Langkah onboarding">
+        <button type="button" data-step="0" class="step-dot w-8 h-2 rounded-full bg-light-primary" aria-label="Langkah 1"></button>
+        <button type="button" data-step="1" class="step-dot w-2 h-2 rounded-full bg-light-outline-variant" aria-label="Langkah 2"></button>
+        <button type="button" data-step="2" class="step-dot w-2 h-2 rounded-full bg-light-outline-variant" aria-label="Langkah 3"></button>
+      </div>
+    </main>
+
+    <!-- STEP 4: PREFERRED SPORTS PICKER -->
+    <section id="sports-picker" class="hidden flex-1 flex-col justify-center gap-gutter-lg py-6">
+      <div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm mb-2" data-design-text-token="label-sm">Personalisasi</span>
+        <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Pilih Olahraga Favoritmu</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Kami akan memprioritaskan venue dan sesi Blind Game yang sesuai.</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <button type="button" data-fav="Badminton" class="fav-sport-btn min-h-[48px] px-4 py-3 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_tennis</span> Badminton
+        </button>
+        <button type="button" data-fav="Futsal" class="fav-sport-btn min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_soccer</span> Futsal
+        </button>
+        <button type="button" data-fav="Basketball" class="fav-sport-btn min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_basketball</span> Basket
+        </button>
+        <button type="button" data-fav="Padel" class="fav-sport-btn min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_baseball</span> Padel
+        </button>
+        <button type="button" data-fav="Tennis" class="fav-sport-btn min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_tennis</span> Tenis
+        </button>
+        <button type="button" data-fav="Volleyball" class="fav-sport-btn min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_volleyball</span> Voli
+        </button>
+        <button type="button" data-fav="Mini Soccer" class="fav-sport-btn col-span-2 min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">stadium</span> Mini Soccer
+        </button>
+      </div>
+    </section>
+
+    <!-- Bottom Actions -->
+    <footer class="flex flex-col gap-gutter-sm">
+      <button id="next-btn" type="button" class="w-full min-h-[48px] rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+        Lanjut
+      </button>
+      <a id="finish-link" href="../customer-auth/Auth.html" class="hidden w-full min-h-[48px] rounded-full bg-light-primary text-light-on-primary font-label text-label-lg items-center justify-center hover:bg-light-primary-container">
+        Masuk atau Daftar
+      </a>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="9dbd3d62d5edabce===../../images/venue_badminton_surabaya.jpg|||c309dc145a2b0562===../../images/venue_padel_surabaya.jpg|||7c4595e821a87b24===../../images/venue_futsal_surabaya.jpg">
+    (function () {
+      const slides = [
+        {
+          badge: 'Surabaya Launch',
+          title: 'Satu Platform. Semua Olahraga.',
+          desc: 'Temukan GOR badminton, futsal, basket, hingga padel di Surabaya dan cek jadwal kosong secara instan.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrC-AXHbuzGtVRaOGalmkVWfZ-WE0QFmjOnNNiGMzctycWU4kUXU3ZEveWFkfQPR_q7UI8FZw5m7MDXU-A4DgXHAUM0IMWntJnzjZednXs_tvSyXRWWLMiADjK08dkBUkFpEMm4cqttUm66aAMfDn5oD9QzZ3GqlSMmkz_nlGY70_KdNmXsdbZ_mhuNNbs8u4H8t0pUurhpzwgDfeyerdWKlcKE03ZmC6TEddU7Sns52VkBB8zUYKoYNftNFPuivB04MsOE'
+        },
+        {
+          badge: 'Booking Cepat & Aman',
+          title: 'Pilih Lapangan & Bayar Seketika',
+          desc: 'Bandingkan harga transparan, kunci slot waktu pilihanmu, dan dapatkan tiket QR digital tanpa antre.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBtn_bTvJwyx3XQ_vrwgEsjZSJNbOyMin6rbEtBNYwIXEMf11Gvpf8yEe5pEVpegf7Qg_M3pyxpy_ZFxUwKAcrdmv846s5TnlW3ltm864Vy-6p7lac5-rbpy0hJWs3Lj4TK-p1mF_0Ugybsp9Uc_4Lc_sHZEcLp1sb_byQuY_DMEL2QS7SDaRlawMwfnTPB0KR2dP_QNbPHkj04YyBBbkWK3dz1fNji1JTQcMcSrkth0zuk9NYBh3xXuQ9eGTXb8Q'
+        },
+        {
+          badge: 'Komunitas & Blind Game',
+          title: 'Tidak Ada Teman Main? Gabung Saja',
+          desc: 'Ikuti sesi Blind Game terbuka sesuai level kemampuanmu dan bertemu pemain baru di Surabaya.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBUFFkdSp6Dq5dcZU8O5iFw3qMG0nLQ9KhVdXd-AbsTGIKK2P07aiCfzKuVJepBi33guAYLvMWV4-uKZNT-2EWmHoCHGtP-gJNRkcUEIlRNioRS138DLOaBSdHKttjnt52DFBPKbcVVqkaK30VEHNn8MK9FTrF0BGOGXEwEjFHUSgvB4QDJHDDeq8lpV0kuB3WsbJfPkKliD5PVXVgXVQLMRNXG8HCcAZt21u-I1-r-mEu1jpX_y77TCOhVTjQ9RyI'
+        }
+      ];
+
+      let current = 0;
+      const slidesEl = document.getElementById('onboarding-slides');
+      const pickerEl = document.getElementById('sports-picker');
+      const nextBtn = document.getElementById('next-btn');
+      const finishLink = document.getElementById('finish-link');
+
+      function renderSlide(idx) {
+        current = idx;
+        const s = slides[idx];
+        document.getElementById('slide-badge').textContent = s.badge;
+        document.getElementById('slide-title').textContent = s.title;
+        document.getElementById('slide-desc').textContent = s.desc;
+        document.getElementById('slide-img').src = s.img;
+
+        document.querySelectorAll('.step-dot').forEach(function (d, i) {
+          d.className = i === idx
+            ? 'step-dot w-8 h-2 rounded-full bg-light-primary'
+            : 'step-dot w-2 h-2 rounded-full bg-light-outline-variant';
+        });
+      }
+
+      document.querySelectorAll('.step-dot').forEach(function (d) {
+        d.addEventListener('click', function () {
+          renderSlide(parseInt(d.getAttribute('data-step'), 10));
+        });
+      });
+
+      nextBtn.addEventListener('click', function () {
+        if (current < slides.length - 1) {
+          renderSlide(current + 1);
+        } else {
+          slidesEl.classList.add('hidden');
+          pickerEl.classList.remove('hidden');
+          pickerEl.classList.add('flex');
+          nextBtn.classList.add('hidden');
+          finishLink.classList.remove('hidden');
+          finishLink.classList.add('flex');
+        }
+      });
+
+      document.querySelectorAll('.fav-sport-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const isSelected = btn.classList.contains('bg-light-primary');
+          if (isSelected) {
+            btn.classList.remove('bg-light-primary', 'text-light-on-primary');
+            btn.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          } else {
+            btn.classList.add('bg-light-primary', 'text-light-on-primary');
+            btn.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
